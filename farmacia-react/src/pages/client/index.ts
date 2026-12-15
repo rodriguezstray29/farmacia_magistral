@@ -1,0 +1,15 @@
+export { CarritoPage } from "./CarritoPage";
+export { CatalogoPage } from "./CatalogoPage";
+export { CheckoutPage } from "./CheckoutPage";
+export { CuentaPage } from "./CuentaPage";
+export { DireccionesPage } from "./DireccionesPage";
+export { InicioPage } from "./InicioPage";
+export { InicioSesionPage } from "./InicioSesionPage";
+export { NotificacionesPage } from "./NotificacionesPage";
+export { PedidosPage } from "./PedidosPage";
+export { PedidoDetallePage } from "./PedidoDetallePage";
+export { PuntosPage } from "./PuntosPage";
+export { ProductoDetallePage } from "./ProductoDetallePage";
+export { PromocionesPage } from "./PromocionesPage";
+export { RecuperarContrasenaPage } from "./RecuperarContrasenaPage";
+export { RegistroPage } from "./RegistroPage";

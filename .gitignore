@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Builds
+dist/
+build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.neon.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary / backups
+*.bak
+*.bak.*
+*.tmp
+*.tsbuildinfo
+
+# Database dumps/backups (do not commit private data)
+*.dump
+*dump*.sql
+*backup*.sql
+migration-validation-report.*

@@ -1,0 +1,17 @@
+export { AdminAuditoriaPage } from "./AdminAuditoriaPage";
+export { AdminCategoriasPage } from "./AdminCategoriasPage";
+export { AdminClientesPage } from "./AdminClientesPage";
+export { AdminComprasPage } from "./AdminComprasPage";
+export { AdminDashboardPage } from "./AdminDashboardPage";
+export { AdminDeliveryPage } from "./AdminDeliveryPage";
+export { AdminInventarioPage } from "./AdminInventarioPage";
+export { AdminInventarioStatsPage } from "./AdminInventarioStatsPage";
+export { AdminLoginPage } from "./AdminLoginPage";
+export { AdminNotificacionesPage } from "./AdminNotificacionesPage";
+export { AdminPedidosPage } from "./AdminPedidosPage";
+export { AdminPromocionesPage } from "./AdminPromocionesPage";
+export { AdminProductosPage } from "./AdminProductosPage";
+export { AdminUsuariosPage } from "./AdminUsuariosPage";
+export { AdminVentasPage } from "./AdminVentasPage";
+export { NotFoundPage } from "./NotFoundPage";
+export { ReportesPage } from "./ReportesPage";
